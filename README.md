@@ -18,9 +18,6 @@ Here are the core projects I am planning to build to master C++ concepts:
 *   **Goal:** Deep dive into the C++ Standard Template Library (STL) - Vectors, Maps, and Iterators.
 *   **Features:** Real-time stock tracking, product search by ID, sorting by price/quantity, and automated low-stock alerts.
 
-### 4. 🐍 Classic Terminal Snake Game
-*   **Goal:** Understand real-time input handling, game loops in C++, and dynamic memory allocation.
-*   **Features:** Continuous movement logic, score tracking, collision detection, and increasing difficulty levels.
 
 ---
 *Roadmap locked in. Code commits incoming soon!*
